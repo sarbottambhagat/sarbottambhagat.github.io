@@ -4,28 +4,37 @@ title: About Me
 slug: about
 permalink: /about/
 ---
-<style>.about-section{padding:38px 0}.about-section .content>h2:first-child{margin-top:0}@media(max-width:680px){.about-section{padding:28px 0}}</style>
+<style>
+.about-section{padding:38px 0}.about-section .content>h2:first-child{margin-top:0}
+.academic-timeline{list-style:none;margin:24px 0 0 6px;padding:0 0 0 24px;border-left:2px solid var(--line)}
+.academic-timeline li{position:relative;margin:0;padding:0 0 25px}
+.academic-timeline li:last-child{padding-bottom:0}
+.academic-timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid var(--cream);box-sizing:border-box}
+.academic-timeline .timeline-date{font-size:.85rem;font-weight:600;color:var(--muted);margin:0 0 4px}
+.academic-timeline h3{font-size:1.08rem;line-height:1.45;margin:0 0 3px}
+.academic-timeline p{margin:0}
+@media(max-width:680px){.about-section{padding:28px 0}}
+</style>
 <section class="section about-section"><div class="wrap content">
 <h1>About Me</h1>
-<p class="lead">There is more to my life than research, teaching, and academic conferences.</p>
+<p class="lead">Thanks for stopping by! I'm glad you're here.</p>
+<p>I'm an educator, researcher, and naturally curious person who enjoys understanding how things work, exploring new ideas, and connecting what I learn with what I teach.</p>
+<p>This website is a space where I bring together my academic work, professional interests, and reflections on the evolving relationship between people and technology.</p>
+</div></section>
+<section class="section soft about-section"><div class="wrap content"><h2>Academic Journey</h2>
+<ol class="academic-timeline"><li><p class="timeline-date">2026–present</p><h3>Associate Professor of Information Systems and Business Analytics</h3><p>University of Wisconsin–Eau Claire</p></li>
+<li><p class="timeline-date">2023–2026</p><h3>Assistant Professor of Information Systems and Business Analytics</h3><p>University of Wisconsin–Eau Claire</p></li>
+<li><p class="timeline-date">2021–2023</p><h3>Assistant Professor</h3><p>Augusta University</p></li>
+<li><p class="timeline-date">2021</p><h3>PhD, Business Computer Information Systems</h3><p>University of North Texas · Minor in Decision Sciences</p></li>
+<li><p class="timeline-date">2016</p><h3>MBA</h3><p>Washburn University</p></li>
+<li><p class="timeline-date">2014</p><h3>BBA</h3><p>Tribhuvan University</p></li></ol>
+</div></section>
+<section class="section about-section"><div class="wrap content"><h2>Beyond Academia</h2>
+<p>There is more to my life than research, teaching, and academic conferences.</p>
 <p>I live in Eau Claire, Wisconsin, with my wife and daughter, and we love calling this place home. Outside of work, I enjoy spending time with my family, traveling, hiking, and being outdoors. Mountains and beautiful landscapes are especially appealing to me.</p>
-<h2>Beyond Academia</h2>
 <p>One of my favorite creative outlets is nature and landscape photography. I enjoy the entire process, not just taking the picture: finding a scene, capturing it, editing the image, and eventually printing it. Some of my photographs become part of our home decor, while others make their way onto <a href="https://www.instagram.com/srbtm_b" target="_blank" rel="noopener noreferrer">my Instagram</a>.</p>
 <p>It's a hobby that combines my love of travel and the outdoors with the satisfaction of creating something I can enjoy and share long after a trip is over.</p>
 </div></section>
-<section class="section soft about-section"><div class="wrap content"><h2>Academic Journey</h2>
-<p>My academic path has taken me through several institutions and brought me to the University of Wisconsin–Eau Claire, where I serve as an Associate Professor of Information Systems and Business Analytics.</p>
-<h3>Academic Appointments</h3>
-<div class="pub"><strong>University of Wisconsin–Eau Claire</strong><p>Associate Professor of Information Systems and Business Analytics · 2026–present<br>Assistant Professor of Information Systems and Business Analytics · 2023–2026</p></div>
-<div class="pub"><strong>Augusta University</strong><p>Assistant Professor · 2021–2023</p></div>
-<h3>Education</h3>
-<ul>
-<li><strong>PhD, Business Computer Information Systems</strong> (minor in Decision Sciences), University of North Texas, 2021</li>
-<li><strong>MBA</strong>, Washburn University, 2016</li>
-<li><strong>BBA</strong>, Tribhuvan University, 2014</li>
-</ul>
-</div></section>
-<section class="section about-section"><div class="wrap content"><h2>Before Academia</h2><p>Before pursuing my doctoral studies, I worked in business development and operations analysis. These experiences provided an industry perspective that complements my academic work in information systems and business analytics.</p><div class="pub"><strong>McColla Enterprises</strong><p>Operations Analyst · Topeka, Kansas · 2016</p></div><div class="pub"><strong>Toyota Motors</strong><p>Business Development Executive · Kathmandu, Nepal · 2014–2015</p></div></div></section>
 <section class="section soft about-section"><div class="wrap content"><h2>CV &amp; Connect</h2>
 <p>For a detailed record of my publications, teaching, curriculum development, and academic service, you can download my CV.</p>
 <p><a class="btn primary" href="{{ '/assets/css/Bhagat_CV.pdf' | relative_url }}" download>Download Academic CV (PDF)</a></p>
