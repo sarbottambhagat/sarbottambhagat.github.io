@@ -119,7 +119,7 @@ p{margin:0 0 16px}
 .focus-grid p{margin:0}
 .home-reading{max-width:830px}
 .home-highlights{list-style:none;padding:0;margin:0}
-.home-highlights li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.home-highlights li{display:block;border:0;padding:0 0 12px}
 .highlight-category{font-size:.83rem;color:var(--muted);font-weight:600}
 .home-highlights a{font-weight:600;text-underline-offset:3px}
 .highlight-meta{display:block;font-size:.88rem;color:var(--muted);margin-top:3px}
@@ -134,7 +134,32 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
  .home-hero{padding:32px 0}
  .home-section{padding:34px 0}
  .focus-grid{grid-template-columns:1fr;gap:22px}
- .home-highlights li{grid-template-columns:1fr;gap:3px}
+ 
  .home-hero .hero-photo{max-width:220px}
  .home-page .site-header .links{gap:10px 16px}
 }
+
+/* Homepage highlight groups */
+.highlight-group{border-bottom:1px solid var(--line);padding:0 0 20px;margin:0 0 20px}
+.highlight-group h3{margin:0 0 12px;font-size:1.12rem}
+.home-highlights{display:block}
+
+/* Interior page sections */
+.research-section,.teaching-section,.engagement-section,.about-section{padding:38px 0}
+.research-section .content>h2:first-child,.teaching-section .content>h2:first-child,.engagement-section .content>h2:first-child,.about-section .content>h2:first-child{margin-top:0}
+.research-section .pub h3{margin:0 0 5px;font-size:1.05rem;line-height:1.5}
+.research-section .pub p{margin:3px 0}
+.research-section .page-toc{margin-bottom:0}
+.teaching-section .page-toc,.engagement-section .page-toc{margin-bottom:24px}
+.teaching-section .pub h3,.engagement-section .pub h3{margin:0 0 5px;font-size:1.12rem}
+.teaching-section .pub p,.engagement-section .pub p{margin:5px 0 12px}
+@media(max-width:680px){.research-section,.teaching-section,.engagement-section,.about-section{padding:28px 0}}
+
+/* Academic timeline */
+.academic-timeline{list-style:none;margin:24px 0 0 6px;padding:0 0 0 24px;border-left:2px solid var(--line)}
+.academic-timeline li{position:relative;margin:0;padding:0 0 25px}
+.academic-timeline li:last-child{padding-bottom:0}
+.academic-timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid var(--cream);box-sizing:border-box}
+.academic-timeline .timeline-date{font-size:.85rem;font-weight:600;color:var(--muted);margin:0 0 4px}
+.academic-timeline h3{font-size:1.08rem;line-height:1.45;margin:0 0 3px}
+.academic-timeline p{margin:0}
