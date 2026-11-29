@@ -14,7 +14,7 @@ title: Home
 <h2>Academic Focus</h2>
 <div class="focus-grid">
 <div><h3><a href="{{ '/research/' | relative_url }}">People, Information &amp; Technology</a></h3><p>Information quality, trust, misinformation, digital behavior, and human–AI interaction.</p></div>
-<div><h3><a href="{{ '/research/' | relative_url }}">Research Methods &amp; Analytics</a></h3><p>Quantitative empirical research and statistical modeling, complemented by interests in machine learning and computational text analysis.</p></div>
+<div><h3><a href="{{ '/research/' | relative_url }}#research-methods">Research Methods &amp; Analytics</a></h3><p>Quantitative empirical research and statistical modeling, complemented by interests in machine learning and computational text analysis.</p></div>
 <div><h3><a href="{{ '/teaching/' | relative_url }}">Technology &amp; Business Education</a></h3><p>Information systems, business analytics, machine learning, AI systems, and curriculum development.</p></div>
 </div></div></section>
 <section class="section soft home-section"><div class="wrap home-reading">
