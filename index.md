@@ -2,12 +2,31 @@
 layout: default
 title: Home
 ---
-<section class="hero"><div class="wrap hero-layout"><div class="hero-copy">
-<p class="lead">I am an Information Systems scholar studying how people evaluate information, interact with digital technologies, and make decisions in technology-mediated environments.</p>
-<p>My research examines digital behavior, information quality, trust, and human–AI interaction. I also develop and teach courses in business analytics, machine learning, and AI, connecting analytical methods with business problems and responsible decision-making.</p>
+<section class="hero home-hero"><div class="wrap hero-layout"><div class="hero-copy">
+<h1>Sarbottam Bhagat, PhD</h1>
+<p class="home-appointment">Associate Professor of Information Systems and Business Analytics</p>
+<p class="home-affiliation">University of Wisconsin–Eau Claire</p>
+<p class="lead">I study how people evaluate information, interact with digital technologies, and make decisions in technology-mediated environments.</p>
+<p>My work brings together behavioral information systems research, quantitative and computational methods, and business education.</p>
+<div class="actions"><a class="btn primary" href="{{ '/assets/css/Bhagat_CV.pdf' | relative_url }}">Academic CV (PDF)</a><a class="btn" href="https://scholar.google.com/citations?user=XibMQWIAAAAJ&amp;hl=en">Google Scholar</a><a class="home-profile" href="https://www.linkedin.com/in/sarbottamb/">LinkedIn</a></div>
 </div><img class="hero-photo" src="{{ '/assets/css/20241001_Bhagat_Sarbottam.jpeg' | relative_url }}" alt="Professional portrait of Sarbottam Bhagat"></div></section>
-<section class="section"><div class="wrap"><h2>Research: People, Information, and Technology</h2><p>My research investigates how perceptions, motivations, social influences, and technological characteristics shape people's digital behaviors. Published studies address information sharing and verification, privacy, cybersecurity, and experiences with digital technologies. My current work increasingly examines information quality, trust, and human–AI interaction, including AI-generated information and AI-supported learning.</p><p><a href="{{ '/research/' | relative_url }}">Explore research and publications →</a></p></div></section>
-<section class="section soft"><div class="wrap"><h2>Applied Data Science &amp; AI</h2><p>My approach to applied data science emphasizes systematic analytical problem-solving, informed by the CRISP-DM framework. I focus on understanding business problems, evaluating data quality, choosing appropriate analytical methods, and interpreting results responsibly. This work connects technical analysis with Information Systems foundations and evidence-based decision-making.</p><p><a href="{{ '/applied-data-science/' | relative_url }}">Explore applied data science and AI →</a></p></div></section>
-<section class="section"><div class="wrap"><h2>Teaching &amp; Curriculum Development</h2><p>I teach Information Systems and Business Analytics by connecting conceptual understanding, technical skills, and analytical judgment. At UW–Eau Claire, I initiated and developed undergraduate courses in advanced business analytics and AI systems in business. My teaching helps students select appropriate methods, question analytical outputs, and make informed decisions.</p><p><a href="{{ '/teaching/' | relative_url }}">Explore teaching and curriculum →</a></p></div></section>
-<section class="section soft"><div class="wrap"><h2>Professional Engagement &amp; Collaboration</h2><p>My professional activities connect scholarly research, technology education, and organizational practice. I contribute through conference leadership and peer review, have participated in university–industry AI initiatives, and develop professional education on responsible AI use and information reliability. I welcome research collaborations and conversations with organizations working on information quality, human–AI interaction, and applied analytics.</p><p><a href="{{ '/engagement/' | relative_url }}">Explore engagement and collaboration →</a></p></div></section>
-<section class="section"><div class="wrap content"><h2>Connect</h2><p>I welcome scholarly collaborations, academic partnerships, and conversations about Information Systems, AI, and analytics education.</p><p><a href="mailto:BhagatS@uwec.edu">BhagatS@uwec.edu</a> · <a href="https://scholar.google.com/citations?user=XibMQWIAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/sarbottamb/">LinkedIn</a> · <a href="https://github.com/sarbottambhagat">GitHub</a> · <a href="{{ '/assets/css/Bhagat_CV.pdf' | relative_url }}">Academic CV (PDF)</a></p></div></section>
+<section class="section home-section"><div class="wrap">
+<h2>Academic Focus</h2>
+<div class="focus-grid">
+<div><h3><a href="{{ '/research/' | relative_url }}">People, Information &amp; Technology</a></h3><p>Information quality, trust, misinformation, digital behavior, and human–AI interaction.</p></div>
+<div><h3><a href="{{ '/research/' | relative_url }}">Research Methods &amp; Analytics</a></h3><p>Quantitative empirical research and statistical modeling, complemented by interests in machine learning and computational text analysis.</p></div>
+<div><h3><a href="{{ '/teaching/' | relative_url }}">Technology &amp; Business Education</a></h3><p>Information systems, business analytics, machine learning, AI systems, and curriculum development.</p></div>
+</div></div></section>
+<section class="section soft home-section"><div class="wrap home-reading">
+<h2>Selected Highlights</h2>
+<ul class="home-highlights">
+<li><span class="highlight-category">Research</span><div><a href="https://doi.org/10.1080/10580530.2026.2647719">Understanding Protective Cybersecurity Behaviors</a><span class="highlight-meta">Information Systems Management · 2026</span></div></li>
+<li><span class="highlight-category">Research</span><div><a href="https://doi.org/10.1007/s10796-024-10566-y">Emotional and Informational Dynamics in Question-Response Pairs in Online Health Communities</a><span class="highlight-meta">Information Systems Frontiers · 2025 · Multimodal deep learning research</span></div></li>
+<li><span class="highlight-category">Curriculum</span><div><a href="{{ '/teaching/' | relative_url }}">AI Systems in Business</a><span class="highlight-meta">New undergraduate course · Spring 2027 (scheduled)</span></div></li>
+<li><span class="highlight-category">Curriculum</span><div><a href="{{ '/teaching/' | relative_url }}">Data Mining and Machine Learning for Business</a><span class="highlight-meta">Upper-division undergraduate course · Curriculum development</span></div></li>
+<li><span class="highlight-category">Service</span><div><a href="{{ '/engagement/' | relative_url }}">ACM Global Engagement Board</a><span class="highlight-meta">North America Regional Committee · Member, 2026–present</span></div></li>
+<li><span class="highlight-category">Professional education</span><div><a href="{{ '/engagement/' | relative_url }}">Responsible AI in the Workplace</a><span class="highlight-meta">UW–Eau Claire Continuing Education · Spring 2027 (scheduled)</span></div></li>
+</ul>
+<p class="home-perspectives"><a href="{{ '/perspectives/' | relative_url }}">Explore my articles and perspectives →</a></p>
+</div></section>
+<section class="section home-section"><div class="wrap home-reading"><h2>Connect</h2><p>I welcome opportunities for research collaboration, educational initiatives, and professional engagement.</p><p><a href="mailto:BhagatS@uwec.edu">Email</a> · <a href="https://scholar.google.com/citations?user=XibMQWIAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/sarbottamb/">LinkedIn</a> · <a href="https://github.com/sarbottambhagat">GitHub</a></p></div></section>
