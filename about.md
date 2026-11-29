@@ -1,4 +1,5 @@
 ---
+description: "Academic background, professional journey and personal interests of Sarbottam Bhagat, PhD."
 layout: default
 title: About Me
 slug: about
