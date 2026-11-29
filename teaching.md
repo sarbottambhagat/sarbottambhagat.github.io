@@ -1,4 +1,5 @@
 ---
+description: "Teaching and curriculum development in information systems, business analytics, machine learning and AI systems at UW–Eau Claire."
 layout: default
 title: Teaching & Curriculum
 slug: teaching
