@@ -6,8 +6,9 @@ permalink: /perspectives/
 ---
 <section class="section"><div class="wrap content">
 <h1>Perspectives</h1>
-<p class="lead">Articles and reflections on technology, information systems, artificial intelligence, and their implications for people and organizations.</p>
+<p class="lead">This space is where I share my perspectives on technology, artificial intelligence, business, and education, drawing on my experiences as a researcher, educator, and lifelong learner. Through these writings, I hope to encourage thoughtful conversations, challenge prevailing assumptions, and explore questions that extend beyond academic research and the classroom.</p>
 <ul>
+<li><a href="https://www.linkedin.com/pulse/when-ai-convenience-becomes-organizational-dependence-sarbottam-yizhc" target="_blank" rel="noopener noreferrer">When AI Convenience Becomes Organizational Dependence</a></li>
 <li><a href="https://www.linkedin.com/pulse/we-have-students-2-hours-ai-has-them-other-22-bhagat-phd-mba-yej8c" target="_blank" rel="noopener noreferrer">We Have Students for 2 Hours. AI Has Them for the Other 22.</a></li>
 </ul>
 </div></section>
