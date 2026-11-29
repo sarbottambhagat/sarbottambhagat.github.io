@@ -4,17 +4,6 @@ title: About Me
 slug: about
 permalink: /about/
 ---
-<style>
-.about-section{padding:38px 0}.about-section .content>h2:first-child{margin-top:0}
-.academic-timeline{list-style:none;margin:24px 0 0 6px;padding:0 0 0 24px;border-left:2px solid var(--line)}
-.academic-timeline li{position:relative;margin:0;padding:0 0 25px}
-.academic-timeline li:last-child{padding-bottom:0}
-.academic-timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid var(--cream);box-sizing:border-box}
-.academic-timeline .timeline-date{font-size:.85rem;font-weight:600;color:var(--muted);margin:0 0 4px}
-.academic-timeline h3{font-size:1.08rem;line-height:1.45;margin:0 0 3px}
-.academic-timeline p{margin:0}
-@media(max-width:680px){.about-section{padding:28px 0}}
-</style>
 <section class="section about-section"><div class="wrap content">
 <h1>About Me</h1>
 <p class="lead">Thanks for stopping by! I'm glad you're here.</p>
