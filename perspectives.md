@@ -1,4 +1,5 @@
 ---
+description: "Articles and reflections on artificial intelligence, technology, business and education by Sarbottam Bhagat."
 layout: default
 title: Perspectives
 slug: perspectives
