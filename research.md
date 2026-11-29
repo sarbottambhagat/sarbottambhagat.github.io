@@ -1,4 +1,5 @@
 ---
+description: "Research and publications on information quality, trust, misinformation, digital behavior and human–AI interaction."
 layout: default
 title: Research & Publications
 slug: research
