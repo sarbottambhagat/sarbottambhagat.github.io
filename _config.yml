@@ -7,3 +7,17 @@ plugins:
   - jekyll-seo-tag
 exclude:
   - README.md
+
+social:
+  name: Sarbottam Bhagat
+  type: Person
+  links:
+    - https://scholar.google.com/citations?user=XibMQWIAAAAJ&hl=en
+    - https://www.linkedin.com/in/sarbottamb/
+    - https://github.com/sarbottambhagat
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/css/20241001_Bhagat_Sarbottam.jpeg
