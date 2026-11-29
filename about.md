@@ -28,6 +28,6 @@ permalink: /about/
 <section class="section soft about-section"><div class="wrap content"><h2>CV &amp; Connect</h2>
 <p>For a detailed record of my publications, teaching, curriculum development, and academic service, you can download my CV.</p>
 <p><a class="btn primary" href="{{ '/assets/css/Bhagat_CV.pdf' | relative_url }}" download>Download Academic CV (PDF)</a></p>
-<p><a href="https://scholar.google.com/citations?user=XibMQWIAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/sarbottamb/">LinkedIn</a> · <a href="https://github.com/sarbottambhagat">GitHub</a> · <a href="https://www.instagram.com/srbtm_b">Instagram</a></p>
+<p><a href="https://scholar.google.com/citations?user=XibMQWIAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/sarbottamb/">LinkedIn</a> · <a href="https://github.com/sarbottambhagat">GitHub</a></p>
 <p>Email: <a href="mailto:BhagatS@uwec.edu">BhagatS@uwec.edu</a></p>
 </div></section>
