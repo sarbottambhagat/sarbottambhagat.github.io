@@ -1,7 +1,7 @@
 ---
 description: "Sarbottam Bhagat, Associate Professor of Information Systems and Business Analytics at UW–Eau Claire. Research, teaching and academic engagement."
 layout: default
-title: Associate Professor of Information Systems and Business Analytics
+title: Information Systems & Business Analytics
 ---
 <section class="hero home-hero"><div class="wrap hero-layout"><div class="hero-copy">
 <h1>Sarbottam Bhagat, PhD</h1>
