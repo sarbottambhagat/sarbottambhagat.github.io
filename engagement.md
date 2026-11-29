@@ -1,4 +1,5 @@
 ---
+description: "Academic service, professional engagement, industry collaboration and responsible AI education."
 layout: default
 title: Engagement & Service
 slug: engagement
