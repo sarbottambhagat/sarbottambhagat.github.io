@@ -5,7 +5,6 @@ slug: research
 permalink: /research/
 ---
 <section class="section research-section"><div class="wrap content">
-<style>.research-section{padding:38px 0}.research-section .content>h2:first-child{margin-top:0}.research-section .pub h3{margin:0 0 5px;font-size:1.05rem;line-height:1.5}.research-section .pub p{margin:3px 0}.research-section .page-toc{margin-bottom:0}@media(max-width:680px){.research-section{padding:28px 0}}</style>
 <h1>Research &amp; Publications</h1>
 <nav class="page-toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#research-overview">Overview</a></li><li><a href="#research-areas">Research Areas</a></li><li><a href="#research-methods">Methods & Analytics</a></li><li><a href="#current-directions">Current Directions</a></li><li><a href="#journal-articles">Journal Publications</a></li><li><a href="#conference-contributions">Conference Contributions</a></li><li><a href="#research-grants">Funding & Recognition</a></li></ul></nav>
 </div></section>
