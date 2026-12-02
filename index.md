@@ -14,9 +14,9 @@ title: Information Systems & Business Analytics
 <section class="section home-section"><div class="wrap">
 <h2>Academic Focus</h2>
 <div class="focus-grid">
-<div><h3><a href="{{ '/research/' | relative_url }}#research-areas">People, Information &amp; Technology</a></h3><p>Information quality, trust, misinformation, digital behavior, and human–AI interaction.</p></div>
-<div><h3><a href="{{ '/research/' | relative_url }}#research-methods">Research Methods &amp; Analytics</a></h3><p>Quantitative empirical research and statistical modeling, complemented by interests in machine learning and computational text analysis.</p></div>
-<div><h3><a href="{{ '/teaching/' | relative_url }}#teaching-areas">Technology &amp; Business Education</a></h3><p>Information systems, business analytics, machine learning, AI systems, and curriculum development.</p></div>
+<div><h3><a href="{{ '/research/' | relative_url }}#research-areas">Information, Behavior &amp; Human–AI Interaction</a></h3><p>Examining how individuals evaluate, trust, and act on information, with particular attention to misinformation, digital behavior, and decision-making in AI-mediated environments.</p></div>
+<div><h3><a href="{{ '/research/' | relative_url }}#research-methods">Quantitative &amp; Computational Research</a></h3><p>Integrating theory-driven empirical inquiry, statistical modeling, and computational approaches to investigate behavioral and information-related phenomena.</p></div>
+<div><h3><a href="{{ '/teaching/' | relative_url }}#teaching-areas">Information Systems &amp; Curriculum Innovation</a></h3><p>Advancing business education through the integration of information systems, predictive analytics, machine learning, and AI systems, emphasizing applied problem-solving and critical evaluation.</p></div>
 </div></div></section>
 <section class="section soft home-section"><div class="wrap home-reading">
 <h2>Selected Highlights</h2>
